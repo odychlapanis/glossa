@@ -45,7 +45,7 @@ import glossapp
 pip install glossapp
 glossapp run πρόγραμμα.glo          # τρέχει το πρόγραμμα
 glossapp to-py πρόγραμμα.glo        # δείχνει την Python
-glossapp run --plus πρόγραμμα.gpp   # ΓΛΩΣΣΑ++
+glossapp run πρόγραμμα.gpp          # ΓΛΩΣΣΑ++ (τα αρχεία .gpp)
 glossapp from-py πρόγραμμα.py       # Python σε ΓΛΩΣΣΑ++
 glossapp export *.glo --out windows/   # αρχεία για τους διερμηνείς των Windows
 ```
