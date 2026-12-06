@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glossapp"
+version = "0.1.0"
+description = "Η ΓΛΩΣΣΑ του σχολείου σε Python, Jupyter και Google Colab, με μηνύματα λάθους στα ελληνικά"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Odysseas Chlapanis" }]
+requires-python = ">=3.10"
+dependencies = ["pyyaml"]
+keywords = ["ΓΛΩΣΣΑ", "glossa", "education", "greek", "pseudocode", "jupyter", "colab"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Framework :: Jupyter",
+    "Intended Audience :: Education",
+    "Natural Language :: Greek",
+    "Topic :: Education",
+    "Topic :: Software Development :: Interpreters",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "ipython", "numpy", "scikit-learn"]
+
+[project.urls]
+Homepage = "https://github.com/odychlapanis/glossa"
+Issues = "https://github.com/odychlapanis/glossa/issues"
+
+[project.scripts]
+glossapp = "glossapp.cli:main"
+
+[tool.setuptools]
+packages = ["glossapp"]
+
+[tool.setuptools.package-data]
+glossapp = ["names.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
